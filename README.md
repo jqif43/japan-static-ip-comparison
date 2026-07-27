@@ -1,0 +1,1 @@
+# japan-static-ip-comparison
